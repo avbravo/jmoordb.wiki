@@ -1,6 +1,7 @@
 [Repository Design Pattern](https://medium.com/@pererikbergman/repository-design-pattern-e28c0f3e4a30)
 
 `
+
 public interface Repository<T, K> {
     List<T> read();
 
